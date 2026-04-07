@@ -16,7 +16,7 @@
     "default_path": "sidepanel.html"
   },
   "action": {
-    "default_title": "Open Tab Hunter",
+    "default_title": "Open Keyword Hunter",
     "default_icon": {
       "16": "icon16.png",
       "32": "icon32.png"
