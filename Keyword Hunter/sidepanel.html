@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { 
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+      padding: 10px; 
+      margin: 0; 
+      background-color: #ffffff;
+    }
+    input { 
+      width: 100%; 
+      padding: 10px; 
+      margin-bottom: 12px; 
+      box-sizing: border-box; 
+      border: 1px solid #ddd; 
+      border-radius: 8px; 
+      outline: none; 
+    }
+    input:focus { border-color: #1a73e8; }
+    
+    .tab-item { 
+      padding: 10px; 
+      border-radius: 8px; 
+      cursor: pointer; 
+      display: flex; 
+      align-items: flex-start; 
+      gap: 12px; 
+      transition: background 0.2s;
+    }
+    .tab-item:hover { background-color: #f1f3f4; }
+    
+
+    /* The container for the icon with the group background */
+    .icon-wrapper {
+      width: 35px; /* 16px icon + 10px extra width */
+      height: 35px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+      flex-shrink: 0;
+background-color: #f1f3f4; /* CHANGE THIS TO YOUR PERFERRED COLOR */
+    }
+
+    .icon-wrapper img {
+      width: 16px;
+      height: 16px;
+    }
+
+    .tab-info { 
+      overflow: hidden; 
+      flex: 1; 
+      display: flex; 
+      flex-direction: column;
+      gap: 3px;
+    }
+    .tab-title { 
+      font-size: 13px; 
+      white-space: nowrap; 
+      overflow: hidden; 
+      text-overflow: ellipsis; 
+      color: #141414;
+            letter-spacing: normal;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .tab-url { 
+font-size: 11px; 
+      font-weight: 400; /* Regular weight */
+      color: #5f6368; 
+      white-space: nowrap; 
+      overflow: hidden; 
+      text-overflow: ellipsis; 
+      margin: 0;
+      /* Force the same font as the rest of the app */
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    /* Group styling: Dot + Name */
+    .group-container {
+      display: flex;
+      align-items: center;
+      margin-top: 6px;
+    }
+    .group-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .group-name {
+font-size: 11px; /* Matched to URL size */
+      font-weight: 400; /* Matched to URL weight */
+      color: #5f6368; /* Matched to URL color */
+      margin-left: 2px; 
+      /* Removed uppercase and letter-spacing to keep font rendering identical */
+      text-transform: none; 
+      letter-spacing: normal;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    }
+    
+    img { width: 16px; height: 16px; margin-top: 2px; flex-shrink: 0; }
+    #results { display: flex; flex-direction: column; }
+  </style>
+</head>
+<body>
+  <input type="text" id="searchInput" placeholder="Search title, URL, or group..." autofocus>
+  <div id="results"></div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
